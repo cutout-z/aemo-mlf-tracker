@@ -1,14 +1,14 @@
 {
-  "run_date": "2026-11-07",
+  "run_date": "2026-12-07",
   "final_fy": "2026-27",
-  "mmsdm_month_available": "2026-09",
-  "mmsdm_month": "2026-09",
+  "mmsdm_month_available": "2026-10",
+  "mmsdm_month": "2026-10",
   "dudetailsummary_source": "download",
   "registration_list": {
     "state": "downloaded",
     "error": null,
-    "last_modified": "Tue, 27 Oct 2026 01:36:20 GMT",
-    "file_date": "2026-11-07"
+    "last_modified": "Mon, 30 Nov 2026 23:45:48 GMT",
+    "file_date": "2026-12-07"
   },
   "mmsdm_tables": {
     "STATION": "downloaded",
@@ -21,7 +21,7 @@
     "source": "download",
     "last_modified": "Tue, 20 Oct 2026 00:06:00 GMT",
     "sha1": "2f591680c9a8728cf21f4247a034648315245c77",
-    "file_date": "2026-11-07",
+    "file_date": "2026-12-07",
     "state": "published",
     "detail": null
   },
